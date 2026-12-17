@@ -1,4 +1,4 @@
-## Hi, I'm Guan YaoPeng 👋
+## Hi, I'm Felix Guan 👋
 
 Open-source contributor from China, interested in AI tooling and open-source localization (especially Simplified Chinese documentation and translations).
 
