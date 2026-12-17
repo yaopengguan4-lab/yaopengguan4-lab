@@ -17,4 +17,6 @@ Open-source contributor from China, interested in AI tooling and open-source loc
 
 ### Interests
 
-AI tools · open-source localization · documentation quality · GPU computing (ROCm)
+AI tools · open-source localization · documentation quality · GPU computing (ROCm) 
+
+🌐 Personal homepage: https://yaopengguan4-lab.github.io
